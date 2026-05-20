@@ -1,0 +1,1651 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Meghchui Resort — Sajek, Rangamati | Cloud Valley Hideaway</title>
+  <meta name="description"
+    content="Meghchui Resort, Sajek Valley — Premium semi-duplex rooms with Mizoram view, personal balcony, free breakfast & 24/7 service. Book now at Ruilui Para, Rock Garden, Sajek." />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "inverse-surface": "#e3e4ce",
+            "surface-container": "#1f2113",
+            "surface-container-highest": "#343627",
+            "primary-fixed": "#CAFD00",
+            "on-error": "#690005",
+            "tertiary": "#ffffff",
+            "on-secondary-fixed": "#191c1b",
+            "surface": "#0e1208",
+            "background": "#0e1208",
+            "surface-tint": "#CAFD00",
+            "glass-border": "rgba(202,253,0,0.18)",
+            "inverse-primary": "#4a5800",
+            "primary-container": "#CAFD00",
+            "secondary-container": "#464a48",
+            "on-surface-variant": "#c6c9ab",
+            "secondary": "#c4c7c5",
+            "outline-variant": "#454932",
+            "error-container": "#93000a",
+            "surface-dim": "#0e1208",
+            "on-primary-container": "#4c5e00",
+            "outline": "#909378",
+            "on-secondary": "#2e3130",
+            "surface-container-high": "#242617",
+            "glass-fill": "rgba(14,18,8,0.65)",
+            "secondary-fixed": "#e1e3e0",
+            "neon-glow": "rgba(202,253,0,0.15)",
+            "muted-text": "#8E918F",
+            "surface-container-low": "#181b0c",
+            "on-primary-fixed": "#181e00",
+            "surface-container-lowest": "#0a0e05",
+            "on-surface": "#e3e4ce",
+            "surface-bright": "#353826",
+            "primary": "#ffffff",
+            "on-primary": "#2a3300",
+            "on-background": "#e3e4ce"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"
+          },
+          fontFamily: {
+            "body-lg": ["Inter"], "body-md": ["Inter"],
+            "headline-lg": ["Playfair Display"], "headline-md": ["Playfair Display"],
+            "headline-xl": ["Playfair Display"], "button-text": ["Inter"]
+          },
+          fontSize: {
+            "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
+            "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "headline-xl": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "button-text": ["14px", { "lineHeight": "1.0", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .glass-card {
+      background: rgba(14, 18, 8, 0.65);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(202, 253, 0, 0.12);
+    }
+
+    .glass-card-white {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .neon-glow:hover {
+      box-shadow: 0 0 28px rgba(202, 253, 0, 0.5);
+    }
+
+    .neon-text-glow {
+      text-shadow: 0 0 22px rgba(202, 253, 0, 0.55);
+    }
+
+    .accent-text {
+      color: #CAFD00;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .line-accent::after {
+      content: '';
+      display: block;
+      width: 64px;
+      height: 3px;
+      background: #CAFD00;
+      margin-top: 12px;
+    }
+
+    .line-accent-center::after {
+      content: '';
+      display: block;
+      width: 64px;
+      height: 3px;
+      background: #CAFD00;
+      margin: 12px auto 0;
+    }
+
+    #mobile-menu {
+      display: none;
+    }
+
+    #mobile-menu.open {
+      display: block;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .stat-number {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .img-overlay::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(14, 18, 8, 0.95) 0%, rgba(14, 18, 8, 0.4) 50%, transparent 100%);
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 999;
+      width: 58px;
+      height: 58px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 28px rgba(37, 211, 102, 0.65);
+    }
+
+    .sep-lime {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #CAFD00, transparent);
+      opacity: 0.3;
+    }
+
+    .pkg-featured {
+      border: 2px solid #CAFD00;
+      box-shadow: 0 0 30px rgba(202, 253, 0, 0.15);
+    }
+
+    .gallery-img {
+      transition: transform 0.6s ease, filter 0.3s ease;
+    }
+
+    .gallery-img:hover {
+      transform: scale(1.05);
+      filter: brightness(1.08);
+    }
+
+    .tab-btn.active {
+      background: #CAFD00;
+      color: #181e00;
+    }
+
+    .offer-badge {
+      background: linear-gradient(135deg, #CAFD00, #a8d400);
+      color: #181e00;
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(-10px)
+      }
+    }
+
+    .float-anim {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes pulse-ring {
+      0% {
+        box-shadow: 0 0 0 0 rgba(202, 253, 0, 0.4)
+      }
+
+      70% {
+        box-shadow: 0 0 0 16px rgba(202, 253, 0, 0)
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(202, 253, 0, 0)
+      }
+    }
+
+    .pulse-ring {
+      animation: pulse-ring 2.2s ease-out infinite;
+    }
+  </style>
+</head>
+
+<body
+  class="bg-background text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden">
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-glass-fill backdrop-blur-md border-b border-glass-border shadow-lg"
+    id="navbar">
+    <div class="max-w-[1380px] mx-auto flex justify-between items-center px-5 md:px-6 h-20">
+      <a href="#home" class="flex items-center">
+        <img src="https://i.ibb.co.com/TBhkYfxM/Meghchui-Resort-removebg-preview.png" alt="Meghchui Resort Logo"
+          class="h-[70px] w-auto object-contain" onerror="this.style.display='none'" />
+      </a>
+      <div class="hidden md:flex items-center gap-7">
+        <a href="#home" class="text-primary-fixed font-bold border-b-2 border-primary-fixed pb-0.5 text-base">Home</a>
+        <a href="#about"
+          class="text-on-surface-variant hover:text-primary-fixed transition-colors text-base font-medium">About</a>
+        <a href="#rooms"
+          class="text-on-surface-variant hover:text-primary-fixed transition-colors text-base font-medium">Rooms</a>
+        <a href="#amenities"
+          class="text-on-surface-variant hover:text-primary-fixed transition-colors text-base font-medium">Amenities</a>
+        <a href="#gallery"
+          class="text-on-surface-variant hover:text-primary-fixed transition-colors text-base font-medium">Gallery</a>
+        <a href="#offer"
+          class="text-on-surface-variant hover:text-primary-fixed transition-colors text-base font-medium">Offers</a>
+        <a href="#contact"
+          class="text-on-surface-variant hover:text-primary-fixed transition-colors text-base font-medium">Contact</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/8801834682762?text=Hi%20Meghchui%20Resort%2C%20I%20want%20to%20book%20a%20room"
+          target="_blank"
+          class="bg-primary-fixed text-on-primary-fixed px-6 py-3 rounded-full font-bold text-base hover:brightness-110 transition-all duration-300 active:scale-95 shadow-md neon-glow hidden sm:block">
+          Book Now
+        </a>
+        <button id="menu-toggle" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Toggle menu">
+          <span class="w-6 h-0.5 bg-on-surface block"></span>
+          <span class="w-6 h-0.5 bg-on-surface block"></span>
+          <span class="w-6 h-0.5 bg-on-surface block"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="md:hidden bg-surface-container border-t border-glass-border px-5 pb-6 pt-4">
+      <div class="flex flex-col gap-4">
+        <a href="#home" class="text-primary-fixed font-bold text-sm">Home</a>
+        <a href="#about" class="text-on-surface-variant text-sm font-medium">About</a>
+        <a href="#rooms" class="text-on-surface-variant text-sm font-medium">Rooms</a>
+        <a href="#amenities" class="text-on-surface-variant text-sm font-medium">Amenities</a>
+        <a href="#gallery" class="text-on-surface-variant text-sm font-medium">Gallery</a>
+        <a href="#offer" class="text-on-surface-variant text-sm font-medium">Offers</a>
+        <a href="#contact" class="text-on-surface-variant text-sm font-medium">Contact</a>
+        <a href="https://wa.me/8801834682762" target="_blank"
+          class="bg-primary-fixed text-on-primary-fixed px-6 py-3 rounded-full font-bold text-sm text-center mt-2">Book
+          Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION 1 — HERO
+    ============================================================ -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden" id="home">
+      <div class="absolute inset-0 z-0">
+        <img
+          src="https://scontent.fjsr11-1.fna.fbcdn.net/v/t39.30808-6/565643330_1279200320674465_6660755151724952832_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=86c6b0&_nc_eui2=AeHwhDH4MewpjNrY8Ot1jgL58ajr6UTmoovxqOvpROaii38M_si0BJwCiO05CmdMlb4ovo9cjkaywzpkjHjvo2q0&_nc_ohc=fttj-PzqfcYQ7kNvwGp1Xni&_nc_oc=AdrMxjHe2lxhoZoAoMpQqQFPLWzRy-MvGlFcaHUwdpQrHarMStXAR80IW_upy7c3qus&_nc_zt=23&_nc_ht=scontent.fjsr11-1.fna&_nc_gid=nJYqwJVIsVHsFXAfy5TEpw&_nc_ss=7b2a8&oh=00_Af6A9V4umrtpf7NSVVfSvH85-UnlwECsfEGuhnjerLA9aQ&oe=6A137B9A"
+          alt="Sajek Valley misty cloud mountains Bangladesh" class="w-full h-full object-cover"
+          onerror="this.src='https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=2400&q=95'" />
+        <div class="absolute inset-0 bg-gradient-to-r from-background via-background/70 to-background/20"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background/70 via-transparent to-transparent"></div>
+      </div>
+
+      <!-- Summer Offer Floating Badge -->
+      <div class="absolute top-28 right-6 md:right-10 z-20 float-anim hidden sm:block">
+        <div class="offer-badge px-5 py-3 rounded-2xl shadow-2xl text-center font-black">
+          <div class="text-xs uppercase tracking-widest mb-0.5">Summer Special</div>
+          <div class="text-2xl">20% OFF</div>
+          <div class="text-xs font-semibold opacity-80">Until 25 May 2026</div>
+        </div>
+      </div>
+
+      <div
+        class="max-w-[1280px] mx-auto px-5 md:px-6 relative z-10 grid md:grid-cols-2 gap-10 lg:gap-16 items-center w-full py-16 md:py-24">
+        <!-- Left: Hero Text -->
+        <div class="space-y-6 fade-up">
+          <div class="flex items-center gap-3 flex-wrap">
+            <span
+              class="bg-primary-fixed/15 border border-primary-fixed/30 text-primary-fixed text-xs font-bold px-4 py-2 rounded-full uppercase tracking-widest">☁
+              Sajek Cloud Valley</span>
+            <span
+              class="bg-white/5 border border-white/10 text-white text-xs font-semibold px-4 py-2 rounded-full">Ruilui
+              Para · Rangamati</span>
+          </div>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-black leading-none"
+            style="font-family:'Playfair Display',serif;">
+            Float Above<br />
+            <span class="accent-text neon-text-glow">The Clouds</span><br />
+            at Sajek
+          </h1>
+          <p class="text-on-surface-variant text-lg leading-relaxed max-w-lg">
+            Meghchui Resort — where the misty mountains of Sajek meet premium comfort. Handcrafted semi-duplex rooms
+            with breathtaking Mizoram views, personal balconies, and the serenity you've always dreamed of.
+          </p>
+
+          <div class="flex items-center gap-5 flex-wrap pt-1">
+            <div class="flex items-center gap-2">
+              <div class="flex gap-0.5">
+                <span class="text-primary-fixed text-xl">★★★★★</span>
+              </div>
+              <span class="text-white font-bold text-sm">4.9</span>
+              <span class="text-on-surface-variant text-sm">/ 5 · 500+ guests</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="https://wa.me/8801834682762?text=Hi%20Meghchui%20Resort%2C%20I%20want%20to%20book%20a%20room"
+              target="_blank"
+              class="bg-primary-fixed text-on-primary-fixed px-8 py-4 rounded-full font-bold text-base hover:brightness-110 transition-all active:scale-95 neon-glow pulse-ring inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-lg" style="font-variation-settings:'FILL' 1;">hotel</span>
+              Reserve Your Room
+            </a>
+            <a href="#rooms"
+              class="border border-primary-fixed/50 text-primary-fixed px-8 py-4 rounded-full font-bold text-base hover:bg-primary-fixed/10 transition-all inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-lg">explore</span>
+              View Rooms
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Booking Card -->
+        <div class="relative fade-up">
+          <div class="glass-card rounded-3xl p-7 space-y-5 border border-primary-fixed/20 shadow-2xl">
+            <div class="flex items-start justify-between">
+              <div>
+                <h3 class="text-xl font-bold text-white" style="font-family:'Playfair Display',serif;">
+                  Meghchui<br />Semi-Duplex Suite</h3>
+                <p class="text-on-surface-variant text-xs mt-1 uppercase tracking-widest">Mizoram View · Ruilui Para</p>
+              </div>
+              <div class="offer-badge px-3 py-1.5 rounded-full text-xs font-black">20% OFF</div>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+                <div class="text-xs text-on-surface-variant uppercase tracking-widest mb-1">Check-In</div>
+                <div class="text-white font-bold">After 2:00 PM</div>
+              </div>
+              <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+                <div class="text-xs text-on-surface-variant uppercase tracking-widest mb-1">Check-Out</div>
+                <div class="text-white font-bold">Until 12:00 PM</div>
+              </div>
+            </div>
+            <ul class="space-y-2.5">
+              <li class="flex items-center gap-3 text-sm text-white"><span
+                  class="w-6 h-6 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed text-xs shrink-0">✓</span>Premium
+                Room + Personal Balcony</li>
+              <li class="flex items-center gap-3 text-sm text-white"><span
+                  class="w-6 h-6 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed text-xs shrink-0">✓</span>Free
+                Breakfast + Mineral Water</li>
+              <li class="flex items-center gap-3 text-sm text-white"><span
+                  class="w-6 h-6 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed text-xs shrink-0">✓</span>Swing
+                Chair · Mizoram View</li>
+              <li class="flex items-center gap-3 text-sm text-white"><span
+                  class="w-6 h-6 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed text-xs shrink-0">✓</span>Electricity
+                + Generator · 24/7 Service</li>
+            </ul>
+            <div class="flex items-end justify-between pt-1">
+              <div>
+                <span class="text-primary-fixed font-black text-3xl neon-text-glow"
+                  style="font-family:'Playfair Display',serif;">Starting ৳3,500</span>
+                <span class="text-on-surface-variant text-sm ml-1">/night</span>
+                <div class="text-xs text-on-surface-variant mt-0.5">2–5 guests · Special Offer Price</div>
+              </div>
+            </div>
+            <a href="https://wa.me/8801834682762?text=Hi%20Meghchui%20Resort%2C%20I%20want%20to%20book%20a%20room"
+              target="_blank"
+              class="w-full bg-primary-fixed text-on-primary-fixed py-4 rounded-xl font-black text-base hover:brightness-110 transition-all active:scale-95 text-center block neon-glow">
+              Reserve Now
+            </a>
+            <div class="flex justify-center gap-5 text-xs text-on-surface-variant pt-0.5">
+              <span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary-fixed text-sm"
+                  style="font-variation-settings:'FILL' 1;">phone</span>01834-682762</span>
+              <span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary-fixed text-sm"
+                  style="font-variation-settings:'FILL' 1;">phone</span>01820-032975</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero bottom stats -->
+      <!-- এখানে 'hidden lg:block' যুক্ত করা হয়েছে, যার ফলে এটি ল্যাপটপ/ডেস্কটপ (1024px+) ছাড়া বাকি সব স্ক্রিনে হাইড থাকবে -->
+      <div
+        class="hidden lg:block absolute bottom-0 left-0 right-0 z-10 bg-gradient-to-t from-background to-transparent py-6">
+        <div class="max-w-[1280px] mx-auto px-5 md:px-6">
+          <div class="flex items-center gap-8 overflow-x-auto no-scrollbar flex-wrap">
+
+            <!-- Item 1 -->
+            <div class="flex items-center gap-3 shrink-0">
+              <span class="material-symbols-outlined text-primary-fixed text-2xl"
+                style="font-variation-settings:'FILL' 1;">cloud</span>
+              <div>
+                <div class="text-white font-bold text-sm">Cloud Valley</div>
+                <div class="text-on-surface-variant text-xs">Sajek · Rangamati</div>
+              </div>
+            </div>
+
+            <div class="w-px h-8 bg-white/10 hidden md:block shrink-0"></div>
+
+            <!-- Item 2 -->
+            <div class="flex items-center gap-3 shrink-0">
+              <span class="material-symbols-outlined text-primary-fixed text-2xl"
+                style="font-variation-settings:'FILL' 1;">bed</span>
+              <div>
+                <div class="text-white font-bold text-sm">4 Rooms</div>
+                <div class="text-on-surface-variant text-xs">Semi-Duplex Suites</div>
+              </div>
+            </div>
+
+            <div class="w-px h-8 bg-white/10 hidden md:block shrink-0"></div>
+
+            <!-- Item 3 -->
+            <div class="flex items-center gap-3 shrink-0">
+              <span class="material-symbols-outlined text-primary-fixed text-2xl"
+                style="font-variation-settings:'FILL' 1;">landscape</span>
+              <div>
+                <div class="text-white font-bold text-sm">Mizoram View</div>
+                <div class="text-on-surface-variant text-xs">Panoramic Mountain Vistas</div>
+              </div>
+            </div>
+
+            <div class="w-px h-8 bg-white/10 hidden md:block shrink-0"></div>
+
+            <!-- Item 4 -->
+            <div class="flex items-center gap-3 shrink-0">
+              <span class="material-symbols-outlined text-primary-fixed text-2xl"
+                style="font-variation-settings:'FILL' 1;">support_agent</span>
+              <div>
+                <div class="text-white font-bold text-sm">24/7 Service</div>
+                <div class="text-on-surface-variant text-xs">Always Here for You</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 2 — STATS / TRUST BAR
+    ============================================================ -->
+    <section class="py-16 px-5 md:px-6 bg-surface-container-lowest">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+          <div class="glass-card rounded-2xl p-7 fade-up">
+            <div class="text-4xl font-black text-primary-fixed neon-text-glow stat-number">500+</div>
+            <div class="text-on-surface-variant text-sm mt-2 font-medium">Happy Guests</div>
+          </div>
+          <div class="glass-card rounded-2xl p-7 fade-up">
+            <div class="text-4xl font-black text-primary-fixed neon-text-glow stat-number">4</div>
+            <div class="text-on-surface-variant text-sm mt-2 font-medium">Premium Rooms</div>
+          </div>
+          <div class="glass-card rounded-2xl p-7 fade-up">
+            <div class="text-4xl font-black text-primary-fixed neon-text-glow stat-number">4.9★</div>
+            <div class="text-on-surface-variant text-sm mt-2 font-medium">Guest Rating</div>
+          </div>
+          <div class="glass-card rounded-2xl p-7 fade-up">
+            <div class="text-4xl font-black text-primary-fixed neon-text-glow stat-number">24/7</div>
+            <div class="text-on-surface-variant text-sm mt-2 font-medium">Dedicated Support</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 3 — ABOUT / STORY
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6" id="about">
+      <div class="max-w-[1280px] mx-auto grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <!-- Left: Text -->
+        <div class="space-y-7 fade-up">
+          <div>
+            <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Our Story · Sajek
+              Valley</span>
+            <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent" style="font-family:'Playfair Display',serif;">
+              Where the Clouds Come to Rest</h2>
+          </div>
+          <p class="text-on-surface-variant text-base leading-relaxed">
+            Nestled in the heart of Sajek's Ruilui Para, right beside the famous Sajek Rock Garden, Meghchui Resort was
+            born from a dream — to give every traveler a place where nature's grandeur meets luxurious comfort. Our
+            name, "Meghchui" (মেঘছুই), means "touching the clouds" — and that's exactly what you do here.
+          </p>
+          <p class="text-on-surface-variant text-base leading-relaxed">
+            We offer 4 exclusive single semi-duplex rooms, each designed with care to give you a premium stay in the
+            clouds. Wake up to mist-wrapped mountains, sip morning tea on your private balcony, and watch the clouds
+            float by. This is Sajek, and this is home.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-center gap-4 text-white font-semibold text-sm">
+              <span
+                class="w-7 h-7 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed text-xs shrink-0">✓</span>
+              Located at Ruilui Para, next to Sajek Rock Garden
+            </li>
+            <li class="flex items-center gap-4 text-white font-semibold text-sm">
+              <span
+                class="w-7 h-7 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed text-xs shrink-0">✓</span>
+              4 Exclusive Semi-Duplex Rooms with Mizoram Views
+            </li>
+            <li class="flex items-center gap-4 text-white font-semibold text-sm">
+              <span
+                class="w-7 h-7 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed text-xs shrink-0">✓</span>
+              Free Breakfast, Mineral Water & All Amenities Included
+            </li>
+          </ul>
+          <a href="https://wa.me/8801834682762" target="_blank"
+            class="bg-primary-fixed text-on-primary-fixed px-10 py-4 rounded-full font-bold text-base hover:brightness-110 transition-all active:scale-95 neon-glow inline-block">
+            Talk to Us
+          </a>
+        </div>
+        <!-- Right: Image -->
+        <div class="relative group fade-up">
+          <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1600&q=90"
+            alt="Meghchui Resort misty cabin Sajek Valley"
+            class="rounded-3xl relative z-10 border border-primary-fixed/10 shadow-2xl w-full object-cover aspect-[4/3] transition-all duration-500 group-hover:-translate-y-1 gallery-img"
+            onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1400&q=90'" />
+          <div
+            class="absolute bottom-6 right-6 z-20 glass-card rounded-xl p-4 shadow-xl transition-transform duration-500 group-hover:scale-105">
+            <div class="text-2xl font-black text-primary-fixed neon-text-glow"
+              style="font-family:'Playfair Display',serif;">Meghchui</div>
+            <div class="text-xs text-zinc-300 uppercase tracking-widest">Resort · Sajek Valley<br />Rangamati,
+              Bangladesh</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 4 — EXPERIENCE HIGHLIGHTS
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6 bg-surface-container-lowest">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-16">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">What Makes Meghchui
+            Special</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">A Stay Beyond the Ordinary</h2>
+          <p class="text-on-surface-variant mt-5 max-w-xl mx-auto">From floating in a sea of clouds to watching the
+            Mizoram sunset from your private balcony — every moment at Meghchui is unforgettable.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="relative rounded-3xl overflow-hidden group aspect-[3/4] fade-up">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1000&q=90"
+              alt="Cloud sea sunrise Sajek Valley mountains Bangladesh" class="w-full h-full object-cover gallery-img"
+              onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1000&q=90'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-7 z-10">
+              <div
+                class="w-12 h-12 bg-primary-fixed/20 border border-primary-fixed/40 rounded-xl flex items-center justify-center mb-4">
+                <span class="material-symbols-outlined text-primary-fixed text-2xl"
+                  style="font-variation-settings:'FILL' 1;">cloud</span>
+              </div>
+              <h3 class="text-2xl font-bold mb-2" style="font-family:'Playfair Display',serif;">Sea of Clouds</h3>
+              <p class="text-gray-300 text-sm leading-relaxed">Wake up above the world — a literal sea of clouds
+                surrounds Sajek every morning, creating a surreal dreamscape you'll never forget.</p>
+            </div>
+          </div>
+          <div class="relative rounded-3xl overflow-hidden group aspect-[3/4] md:mt-12 fade-up">
+            <img
+              src="https://scontent.fjsr11-1.fna.fbcdn.net/v/t39.30808-6/565643330_1279200320674465_6660755151724952832_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=86c6b0&_nc_eui2=AeHwhDH4MewpjNrY8Ot1jgL58ajr6UTmoovxqOvpROaii38M_si0BJwCiO05CmdMlb4ovo9cjkaywzpkjHjvo2q0&_nc_ohc=fttj-PzqfcYQ7kNvwGp1Xni&_nc_oc=AdrMxjHe2lxhoZoAoMpQqQFPLWzRy-MvGlFcaHUwdpQrHarMStXAR80IW_upy7c3qus&_nc_zt=23&_nc_ht=scontent.fjsr11-1.fna&_nc_gid=nJYqwJVIsVHsFXAfy5TEpw&_nc_ss=7b2a8&oh=00_Af6A9V4umrtpf7NSVVfSvH85-UnlwECsfEGuhnjerLA9aQ&oe=6A137B9A"
+              alt="Mountain panoramic Mizoram view balcony resort" class="w-full h-full object-cover gallery-img"
+              onerror="this.src='https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000&q=90'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-7 z-10">
+              <div
+                class="w-12 h-12 bg-primary-fixed/20 border border-primary-fixed/40 rounded-xl flex items-center justify-center mb-4">
+                <span class="material-symbols-outlined text-primary-fixed text-2xl"
+                  style="font-variation-settings:'FILL' 1;">landscape</span>
+              </div>
+              <h3 class="text-2xl font-bold mb-2" style="font-family:'Playfair Display',serif;">Mizoram Panorama</h3>
+              <p class="text-gray-300 text-sm leading-relaxed">Gaze into the infinite green mountains of Mizoram from
+                your personal balcony — a view so vast and serene, it resets the soul.</p>
+            </div>
+          </div>
+          <div class="relative rounded-3xl overflow-hidden group aspect-[3/4] fade-up">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000&q=90"
+              alt="Cozy premium resort room luxury interior night" class="w-full h-full object-cover gallery-img"
+              onerror="this.src='https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1000&q=90'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-7 z-10">
+              <div
+                class="w-12 h-12 bg-primary-fixed/20 border border-primary-fixed/40 rounded-xl flex items-center justify-center mb-4">
+                <span class="material-symbols-outlined text-primary-fixed text-2xl"
+                  style="font-variation-settings:'FILL' 1;">king_bed</span>
+              </div>
+              <h3 class="text-2xl font-bold mb-2" style="font-family:'Playfair Display',serif;">Premium Comfort</h3>
+              <p class="text-gray-300 text-sm leading-relaxed">After a day of adventure in the hills, retreat to your
+                cozy semi-duplex room — warm, well-appointed, and perfectly peaceful.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 5 — AMENITIES / SERVICES
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6" id="amenities">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-16">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Everything You Need, Every
+            Stay</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">What's Included in Every Room</h2>
+          <p class="text-on-surface-variant mt-5 max-w-xl mx-auto">Every Meghchui room is fully loaded with premium
+            amenities. You just arrive — we take care of everything else.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">balcony</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Personal Balcony</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Each room features an exclusive private balcony
+              overlooking the Sajek mountains — your own front-row seat to nature's greatest show.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">self_care</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Swing Chair · Cloud Views</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Sway in our signature hanging swing chair while
+              watching clouds drift over the mountains. Pure bliss — mornings, evenings and everything in between.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">free_breakfast</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Free Breakfast</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Start every morning right with our complimentary
+              fresh breakfast. Plus mineral water provided throughout your stay — no extra cost.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">landscape</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Mizoram View Rooms</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">All 4 rooms are designed to face the magnificent
+              Mizoram mountain range — offering panoramic hill views from sunrise to sunset.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">electrical_services</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Electricity + Generator</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Reliable electricity with full generator backup,
+              so you're never left in the dark — charge your devices and stay connected at all times.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">support_agent</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">24/7 Dedicated Service</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Our team is available around the clock. From
+              check-in to check-out, we're here to make your Sajek escape as smooth and memorable as possible.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 6 — ROOMS SHOWCASE
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6 bg-surface-container-lowest" id="rooms">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-12">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Our Exclusive
+            Accommodation</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">Our Premium Rooms</h2>
+          <p class="text-on-surface-variant mt-5 max-w-lg mx-auto">4 exclusive single semi-duplex rooms, each a private
+            mountain sanctuary with breathtaking Mizoram views and premium finishes.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+          <!-- Room 1 -->
+          <div class="rounded-3xl overflow-hidden pkg-featured fade-up">
+            <div class="relative h-64 overflow-hidden">
+              <img
+                src="https://scontent.fjsr11-1.fna.fbcdn.net/v/t39.30808-6/660739974_1404989611428868_3162173950457538472_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHL4JA5RElj_SX3rk5WQ7nUU1CUicscVUpTUJSJyxxVStFvsomrbqgSQKDNK4ZTuL29_pT1mWJaTmHLph3JAp6s&_nc_ohc=oxTImGqSQDsQ7kNvwF4jgcP&_nc_oc=Adq0WRgrlhE_oshzemcTwS3bJxIslLxxn0noenYLDqgcJ6uhFlXFEt7f4RZ3v1jqQYU&_nc_zt=23&_nc_ht=scontent.fjsr11-1.fna&_nc_gid=COpIhau5ezZ101w4uYWi5w&_nc_ss=7b2a8&oh=00_Af5kaFs3wHSIsI6p3yQEUOB3xUKmVjlikzRWWNCH4ur2Fg&oe=6A136FB3"
+                alt="Premium semi-duplex room mountain view interior" class="w-full h-full object-cover gallery-img"
+                onerror="this.src='https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=1200&q=90'" />
+              <div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
+              <div class="absolute top-4 left-4">
+                <span
+                  class="bg-primary-fixed text-on-primary-fixed text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-widest">Most
+                  Loved ★</span>
+              </div>
+            </div>
+            <div class="p-7 space-y-5 bg-surface-container-high">
+              <div>
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="text-primary-fixed text-xs font-bold uppercase tracking-widest">Room Type — Deluxe</span>
+                </div>
+                <h3 class="text-2xl font-bold mb-1" style="font-family:'Playfair Display',serif;">Cloud View Semi-Duplex
+                  Suite</h3>
+                <p class="text-on-surface-variant text-sm">Mizoram View · Personal Balcony · Swing Chair</p>
+              </div>
+              <div class="flex items-end gap-2">
+                <span class="text-3xl font-black text-primary-fixed neon-text-glow">৳3,500</span>
+                <span class="text-on-surface-variant text-sm mb-1">/ night (after 20% off)</span>
+              </div>
+              <ul class="space-y-2 text-sm">
+                <li class="flex items-center gap-2 text-on-surface-variant"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">check_circle</span>Private Balcony +
+                  Panoramic Mizoram View</li>
+                <li class="flex items-center gap-2 text-on-surface-variant"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">check_circle</span>Swing Chair + Free
+                  Breakfast + Mineral Water</li>
+                <li class="flex items-center gap-2 text-on-surface-variant"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">check_circle</span>Electricity +
+                  Generator + 24/7 Service</li>
+                <li class="flex items-center gap-2 text-on-surface-variant"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">check_circle</span>Beside Sajek Rock
+                  Garden · Ruilui Para</li>
+              </ul>
+              <a href="https://wa.me/8801834682762?text=Hi%20Meghchui%20Resort%2C%20I%20want%20to%20book%20the%20Cloud%20View%20Suite"
+                target="_blank"
+                class="w-full bg-primary-fixed text-on-primary-fixed py-3.5 rounded-lg font-bold text-sm hover:brightness-110 transition text-center block neon-glow">
+                Book This Room
+              </a>
+            </div>
+          </div>
+
+          <!-- Room 2 -->
+          <div class="rounded-3xl overflow-hidden glass-card fade-up">
+            <div class="relative h-64 overflow-hidden">
+              <img
+                src="https://scontent.fjsr11-1.fna.fbcdn.net/v/t39.30808-6/659630176_1402543408340155_8157176181912458442_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGhcDi8lA-yO7TQ_aye23LYPOjwBGhp9Dk86PAEaGn0OV4ckrGpD1V-ufHNIeXggJv8AbBDQvp2UzCiLRkF-rvg&_nc_ohc=3yTf-yoDQNUQ7kNvwHQkFJ_&_nc_oc=Adp3zi8uJ44Ni7cNozKafNm7XmRPthx9_5tU_mCOlB8Ly8bW1GZDxYGMa8alL4_Ii9s&_nc_zt=23&_nc_ht=scontent.fjsr11-1.fna&_nc_gid=-uHGNDww85vuDLBYRWJsGg&_nc_ss=7b2a8&oh=00_Af66BIQJgAyHkP5aRuUfdZlZ2K_s2LnDVfnIphCSyMykBQ&oe=6A136823"
+                alt="Duplex cozy room balcony mountain resort Sajek" class="w-full h-full object-cover gallery-img"
+                onerror="this.src='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=90'" />
+              <div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
+              <div class="absolute top-4 left-4">
+                <span
+                  class="bg-white/15 border border-white/20 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-widest">Premium
+                  Stay</span>
+              </div>
+            </div>
+            <div class="p-7 space-y-5">
+              <div>
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="text-primary-fixed text-xs font-bold uppercase tracking-widest">Room Type —
+                    Standard</span>
+                </div>
+                <h3 class="text-2xl font-bold mb-1" style="font-family:'Playfair Display',serif;">Mountain Mist
+                  Semi-Duplex</h3>
+                <p class="text-on-surface-variant text-sm">Mizoram View · Personal Balcony · All Amenities</p>
+              </div>
+              <div class="flex items-end gap-2">
+                <span class="text-3xl font-black text-primary-fixed neon-text-glow">৳3,000</span>
+                <span class="text-on-surface-variant text-sm mb-1">/ night (after 20% off)</span>
+              </div>
+              <ul class="space-y-2 text-sm">
+                <li class="flex items-center gap-2 text-on-surface-variant"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">check_circle</span>Stunning Mizoram
+                  Mountain Views</li>
+                <li class="flex items-center gap-2 text-on-surface-variant"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">check_circle</span>Free Breakfast +
+                  Mineral Water Daily</li>
+                <li class="flex items-center gap-2 text-on-surface-variant"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">check_circle</span>All Basic Amenities
+                  + Generator Backup</li>
+                <li class="flex items-center gap-2 text-on-surface-variant"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">check_circle</span>Steps from Sajek
+                  Rock Garden</li>
+              </ul>
+              <a href="https://wa.me/8801834682762?text=Hi%20Meghchui%20Resort%2C%20I%20want%20to%20book%20the%20Mountain%20Mist%20Room"
+                target="_blank"
+                class="w-full border border-primary-fixed text-primary-fixed py-3.5 rounded-lg font-bold text-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition text-center block">
+                Enquire Now
+              </a>
+            </div>
+          </div>
+
+        </div>
+        <div class="mt-8 glass-card rounded-xl p-4 text-xs text-on-surface-variant text-center leading-relaxed">
+          <span class="material-symbols-outlined text-primary-fixed text-sm align-middle mr-1">info</span>
+          <strong class="text-on-surface">Booking Note:</strong> Confirm your reservation early — only 4 rooms
+          available. Seats fill up fast!
+          <strong class="text-primary-fixed"> 01834-682762 &nbsp;|&nbsp; 01820-032975</strong>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 7 — GALLERY / VIEWS
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6" id="gallery">
+      <div class="max-w-[1280px] mx-auto">
+        <!-- Header Section -->
+        <div class="text-center mb-16 space-y-3">
+          <span
+            class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em] bg-primary-fixed/10 px-4 py-1.5 rounded-full backdrop-blur-sm">
+            Sajek · Rangamati · Mizoram View
+          </span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-4 line-accent-center tracking-tight"
+            style="font-family:'Playfair Display',serif;">
+            The World from Our Windows
+          </h2>
+          <p
+            class="text-on-surface-variant max-w-xl mx-auto text-base md:text-lg opacity-90 font-light leading-relaxed">
+            Every angle at Meghchui is a masterpiece. Explore the beauty that awaits you in the clouds of Sajek.
+          </p>
+        </div>
+
+        <!-- Gallery Grid Container -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+
+          <!-- 1. Large Feature Card (Sajek Valley) -->
+          <div
+            class="relative md:col-span-8 rounded-3xl overflow-hidden group aspect-video md:h-[520px] fade-up shadow-lg border border-white/5">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1600&q=90"
+              alt="Sajek Valley Bangladesh misty mountains panoramic"
+              class="w-full h-full object-cover gallery-img transition-transform duration-1000 ease-out group-hover:scale-105"
+              onerror="this.src='https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1600&q=90'" />
+
+            <!-- Premium Smooth Gradient Overlay -->
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent transition-all duration-500 group-hover:via-background/50">
+            </div>
+
+            <!-- Card Content -->
+            <div
+              class="absolute bottom-0 left-0 p-6 md:p-10 z-10 transform transition-all duration-500 group-hover:translate-y-[-4px]">
+              <div class="text-primary-fixed text-xs font-bold uppercase tracking-widest mb-2 opacity-90">Rangamati ·
+                CHT
+              </div>
+              <h3 class="text-3xl md:text-4xl font-bold mb-3 tracking-wide text-white"
+                style="font-family:'Playfair Display',serif;">Sajek Valley</h3>
+              <p
+                class="text-gray-300 text-sm leading-relaxed max-w-md font-light opacity-90 transition-opacity duration-500">
+                Walk above the clouds at Sajek — Bangladesh's most dramatic hill destination. Konglaak Peak, Ruilui
+                Para,
+                Lusai Village and sunrises that stop time.
+              </p>
+              <!-- Badges with Modern Glassmorphism -->
+              <div class="flex flex-wrap gap-2.5 mt-5">
+                <span
+                  class="glass-card-white backdrop-blur-md bg-white/10 border border-white/10 px-3.5 py-1.5 rounded-full text-xs text-white font-medium tracking-wide shadow-sm hover:bg-white/20 transition-all">Konglaak
+                  Hill</span>
+                <span
+                  class="glass-card-white backdrop-blur-md bg-white/10 border border-white/10 px-3.5 py-1.5 rounded-full text-xs text-white font-medium tracking-wide shadow-sm hover:bg-white/20 transition-all">Rock
+                  Garden</span>
+                <span
+                  class="glass-card-white backdrop-blur-md bg-white/10 border border-white/10 px-3.5 py-1.5 rounded-full text-xs text-white font-medium tracking-wide shadow-sm hover:bg-white/20 transition-all">Cloud
+                  Walk</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Two Stacked Cards -->
+          <div class="grid grid-rows-2 gap-6 md:col-span-4 md:h-[520px]">
+
+            <!-- 2. Morning Mist Magic -->
+            <div class="relative rounded-3xl overflow-hidden group fade-up shadow-lg border border-white/5">
+              <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1000&q=90"
+                alt="Misty hill sunrise Sajek Rangamati Bangladesh"
+                class="w-full h-full object-cover gallery-img transition-transform duration-1000 ease-out group-hover:scale-105"
+                onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1000&q=90'" />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-background via-background/45 to-transparent transition-all duration-500 group-hover:via-background/55">
+              </div>
+              <div
+                class="absolute bottom-0 left-0 p-6 z-10 transform transition-all duration-500 group-hover:translate-y-[-2px]">
+                <div class="text-primary-fixed text-[10px] font-bold uppercase tracking-widest mb-1.5 opacity-90">Cloud
+                  Sunrise · Dawn</div>
+                <h3 class="text-2xl font-bold text-white tracking-wide" style="font-family:'Playfair Display',serif;">
+                  Morning Mist Magic</h3>
+              </div>
+            </div>
+
+            <!-- 3. Mizoram Horizon -->
+            <div class="relative rounded-3xl overflow-hidden group fade-up shadow-lg border border-white/5">
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1000&q=90"
+                alt="Lush green misty forest valley hills"
+                class="w-full h-full object-cover gallery-img transition-transform duration-1000 ease-out group-hover:scale-105"
+                onerror="this.src='https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000&q=90'" />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-background via-background/45 to-transparent transition-all duration-500 group-hover:via-background/55">
+              </div>
+              <div
+                class="absolute bottom-0 left-0 p-6 z-10 transform transition-all duration-500 group-hover:translate-y-[-2px]">
+                <div class="text-primary-fixed text-[10px] font-bold uppercase tracking-widest mb-1.5 opacity-90">
+                  Mizoram ·
+                  Green Hills</div>
+                <h3 class="text-2xl font-bold text-white tracking-wide" style="font-family:'Playfair Display',serif;">
+                  Mizoram Horizon</h3>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Bottom Row: 3 Equal Columns -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+
+          <!-- 4. Balcony Sunrise -->
+          <div class="relative rounded-3xl overflow-hidden group aspect-[4/3] fade-up shadow-md border border-white/5">
+            <img src="https://images.unsplash.com/photo-1560347876-aeef00ee58a1?w=900&q=90"
+              alt="Luxury resort balcony mountain view sunrise"
+              class="w-full h-full object-cover gallery-img transition-transform duration-1000 ease-out group-hover:scale-105"
+              onerror="this.src='https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900&q=90'" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-background via-background/35 to-transparent transition-all duration-500 group-hover:via-background/50">
+            </div>
+            <div
+              class="absolute bottom-0 left-0 p-6 z-10 transform transition-all duration-500 group-hover:translate-y-[-2px]">
+              <h3 class="text-xl font-bold text-white tracking-wide" style="font-family:'Playfair Display',serif;">
+                Balcony
+                Sunrise</h3>
+            </div>
+          </div>
+
+          <!-- 5. Jungle Trails -->
+          <div class="relative rounded-3xl overflow-hidden group aspect-[4/3] fade-up shadow-md border border-white/5">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=900&q=90"
+              alt="Green misty mountains trees nature Sajek"
+              class="w-full h-full object-cover gallery-img transition-transform duration-1000 ease-out group-hover:scale-105"
+              onerror="this.src='https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=900&q=90'" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-background via-background/35 to-transparent transition-all duration-500 group-hover:via-background/50">
+            </div>
+            <div
+              class="absolute bottom-0 left-0 p-6 z-10 transform transition-all duration-500 group-hover:translate-y-[-2px]">
+              <h3 class="text-xl font-bold text-white tracking-wide" style="font-family:'Playfair Display',serif;">
+                Jungle
+                Trails</h3>
+            </div>
+          </div>
+
+          <!-- 6. Cozy Interiors -->
+          <div class="relative rounded-3xl overflow-hidden group aspect-[4/3] fade-up shadow-md border border-white/5">
+            <img src="https://images.unsplash.com/photo-1615880484746-a134be9a6ecf?w=900&q=90"
+              alt="Cozy duplex room interior warm premium resort"
+              class="w-full h-full object-cover gallery-img transition-transform duration-1000 ease-out group-hover:scale-105"
+              onerror="this.src='https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=90'" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-background via-background/35 to-transparent transition-all duration-500 group-hover:via-background/50">
+            </div>
+            <div
+              class="absolute bottom-0 left-0 p-6 z-10 transform transition-all duration-500 group-hover:translate-y-[-2px]">
+              <h3 class="text-xl font-bold text-white tracking-wide" style="font-family:'Playfair Display',serif;">Cozy
+                Interiors</h3>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 8 — SUMMER SPECIAL OFFER
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6 bg-surface-container-lowest relative overflow-hidden" id="offer">
+      <!-- BG accent -->
+      <div class="absolute inset-0 pointer-events-none">
+        <div
+          class="absolute top-0 right-0 w-[600px] h-[600px] rounded-full bg-primary-fixed/5 blur-3xl -translate-y-1/2 translate-x-1/3">
+        </div>
+        <div
+          class="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full bg-primary-fixed/5 blur-3xl translate-y-1/3 -translate-x-1/4">
+        </div>
+      </div>
+      <div class="max-w-[1280px] mx-auto relative z-10">
+        <div class="text-center mb-14">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Limited Time · Exclusive
+            Deal</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">Summer Special Offer ✨</h2>
+          <p class="text-on-surface-variant mt-5 max-w-lg mx-auto">Escape to the clouds this summer with our biggest
+            discount of the season — don't miss out!</p>
+        </div>
+        <div class="max-w-3xl mx-auto">
+          <div class="glass-card rounded-3xl p-10 border-2 border-primary-fixed/40 shadow-2xl text-center fade-up"
+            style="box-shadow: 0 0 50px rgba(202,253,0,0.1);">
+            <div class="inline-block offer-badge px-8 py-4 rounded-2xl mb-8">
+              <div class="text-5xl font-black">20% OFF</div>
+              <div class="text-sm font-bold mt-1">Regular Price</div>
+            </div>
+            <h3 class="text-3xl font-bold mb-4" style="font-family:'Playfair Display',serif;">Full Month of April to 25
+              May 2026</h3>
+            <p class="text-on-surface-variant text-base leading-relaxed mb-8 max-w-xl mx-auto">
+              Book your Meghchui stay during our Summer Special and save 20% on regular prices! Experience premium Sajek
+              living at an incredible value — cloud views, personal balcony, free breakfast and more.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
+              <div class="glass-card-white rounded-xl p-5">
+                <div class="text-primary-fixed font-black text-2xl mb-1">20%</div>
+                <div class="text-xs text-on-surface-variant uppercase tracking-wider">Discount</div>
+              </div>
+              <div class="glass-card-white rounded-xl p-5">
+                <div class="text-primary-fixed font-black text-2xl mb-1">4</div>
+                <div class="text-xs text-on-surface-variant uppercase tracking-wider">Rooms Available</div>
+              </div>
+              <div class="glass-card-white rounded-xl p-5">
+                <div class="text-primary-fixed font-black text-2xl mb-1">May 25</div>
+                <div class="text-xs text-on-surface-variant uppercase tracking-wider">Offer Ends</div>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-4 justify-center">
+              <a href="https://wa.me/8801834682762?text=Hi%20Meghchui%20Resort%2C%20I%20want%20to%20book%20with%20Summer%20Offer"
+                target="_blank"
+                class="bg-primary-fixed text-on-primary-fixed px-10 py-4 rounded-full font-bold text-base hover:brightness-110 transition-all active:scale-95 neon-glow inline-flex items-center gap-2">
+                Claim This Offer
+              </a>
+              <a href="tel:+8801820032975"
+                class="border border-primary-fixed/50 text-primary-fixed px-10 py-4 rounded-full font-bold text-base hover:bg-primary-fixed/10 transition-all">
+                Call to Book
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 9 — LOCATION / HOW TO GET THERE
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-14">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Find Us in the Clouds</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">How to Reach Meghchui</h2>
+          <p class="text-on-surface-variant mt-5 max-w-lg mx-auto">We're located at the heart of Sajek — right beside
+            the Rock Garden in Ruilui Para. Here's how to find us.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+          <div class="space-y-4 fade-up">
+            <div class="glass-card rounded-2xl p-6">
+              <div class="flex items-center gap-3 mb-5">
+                <div
+                  class="w-10 h-10 bg-primary-fixed/20 border border-primary-fixed/30 rounded-xl flex items-center justify-center">
+                  <span class="material-symbols-outlined text-primary-fixed"
+                    style="font-variation-settings:'FILL' 1;">location_on</span>
+                </div>
+                <div>
+                  <div class="text-xs text-on-surface-variant uppercase tracking-widest font-bold">Resort Location</div>
+                  <div class="text-white font-bold">Meghchui Resort, Sajek</div>
+                </div>
+              </div>
+              <div class="space-y-3 text-sm">
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-primary-fixed text-sm mt-0.5"
+                    style="font-variation-settings:'FILL' 1;">location_on</span>
+                  <div>
+                    <div class="font-semibold text-white">Exact Location</div>
+                    <div class="text-on-surface-variant">Ruilui Para, beside Sajek Rock Garden<br />Sajek Valley,
+                      Rangamati, Chittagong</div>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-primary-fixed text-sm mt-0.5"
+                    style="font-variation-settings:'FILL' 1;">near_me</span>
+                  <div>
+                    <div class="font-semibold text-white">Nearest Landmark</div>
+                    <div class="text-on-surface-variant">Sajek Rock Garden — right beside us</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="glass-card rounded-2xl p-6">
+              <div class="flex items-center gap-3 mb-5">
+                <div
+                  class="w-10 h-10 bg-primary-fixed/20 border border-primary-fixed/30 rounded-xl flex items-center justify-center">
+                  <span class="material-symbols-outlined text-primary-fixed"
+                    style="font-variation-settings:'FILL' 1;">directions</span>
+                </div>
+                <div>
+                  <div class="text-xs text-on-surface-variant uppercase tracking-widest font-bold">Route Guide</div>
+                  <div class="text-white font-bold">Getting to Sajek</div>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="glass-card-white px-3 py-1.5 rounded-full text-xs text-on-surface-variant font-medium">Dhaka →
+                  Khagrachhori</span>
+                <span
+                  class="glass-card-white px-3 py-1.5 rounded-full text-xs text-on-surface-variant font-medium">Khagrachhori
+                  → Baghaichhori</span>
+                <span
+                  class="glass-card-white px-3 py-1.5 rounded-full text-xs text-on-surface-variant font-medium">Baghaichhori
+                  → Sajek</span>
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-on-surface-variant font-medium">Army
+                  Convoy Required</span>
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-on-surface-variant font-medium">Jeep
+                  / CNG from Baghaichhori</span>
+              </div>
+            </div>
+            <div class="glass-card rounded-2xl p-6 flex items-center gap-4">
+              <span class="material-symbols-outlined text-primary-fixed text-3xl"
+                style="font-variation-settings:'FILL' 1;">call</span>
+              <div>
+                <div class="text-xs text-on-surface-variant uppercase tracking-widest font-bold mb-1">Need Help Getting
+                  Here?</div>
+                <div class="text-white font-bold">We'll guide you every step of the way</div>
+                <a href="https://wa.me/8801834682762" target="_blank"
+                  class="text-primary-fixed text-sm font-bold mt-1 block hover:underline">WhatsApp us for directions
+                  →</a>
+              </div>
+            </div>
+          </div>
+          <!-- Right image -->
+          <div class="relative group fade-up">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1400&q=90"
+              alt="Sajek Valley mountain road travel Bangladesh"
+              class="rounded-3xl w-full object-cover aspect-[4/3] border border-primary-fixed/10 shadow-xl gallery-img"
+              onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1400&q=90'" />
+            <div class="absolute inset-0 rounded-3xl bg-gradient-to-t from-background/60 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 z-10">
+              <div class="text-primary-fixed text-xs font-bold uppercase tracking-widest mb-1">📍 Sajek Valley</div>
+              <div class="text-white font-bold text-lg">Ruilui Para, Rangamati</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 10 — WHY CHOOSE MEGHCHUI
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6 bg-surface-container-lowest">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-14">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Why Guests Love Us</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">Why Choose Meghchui?</h2>
+          <p class="text-on-surface-variant mt-5 max-w-lg mx-auto">We don't just offer a room — we craft an experience
+            where every detail is designed to make your Sajek stay extraordinary.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="glass-card rounded-2xl p-7 text-center hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-16 h-16 bg-primary-fixed/10 border border-primary-fixed/30 rounded-2xl flex items-center justify-center mb-5 mx-auto group-hover:bg-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-4xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">verified</span>
+            </div>
+            <h3 class="font-bold text-lg mb-3">Prime Location</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Right beside Sajek Rock Garden in Ruilui Para —
+              the best position in the entire valley for views, accessibility and atmosphere.</p>
+          </div>
+          <div
+            class="glass-card rounded-2xl p-7 text-center hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-16 h-16 bg-primary-fixed/10 border border-primary-fixed/30 rounded-2xl flex items-center justify-center mb-5 mx-auto group-hover:bg-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-4xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">private_connectivity</span>
+            </div>
+            <h3 class="font-bold text-lg mb-3">Exclusive & Private</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Only 4 rooms — your stay is intimate and
+              personal. No crowds, no noise. Just you, the mountains and the clouds.</p>
+          </div>
+          <div
+            class="glass-card rounded-2xl p-7 text-center hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-16 h-16 bg-primary-fixed/10 border border-primary-fixed/30 rounded-2xl flex items-center justify-center mb-5 mx-auto group-hover:bg-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-4xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">savings</span>
+            </div>
+            <h3 class="font-bold text-lg mb-3">Best Value in Sajek</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Premium amenities, free breakfast, balcony views
+              — all at the most competitive prices in Sajek. Luxury without the luxury price tag.</p>
+          </div>
+          <div
+            class="glass-card rounded-2xl p-7 text-center hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-16 h-16 bg-primary-fixed/10 border border-primary-fixed/30 rounded-2xl flex items-center justify-center mb-5 mx-auto group-hover:bg-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-4xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">favorite</span>
+            </div>
+            <h3 class="font-bold text-lg mb-3">Heartfelt Hospitality</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">From the moment you book to the moment you leave,
+              we treat every guest like family. 24/7 care, personal attention, every time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 11 — TESTIMONIALS
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-14">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Our Guests Say</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">Stories from the Clouds</h2>
+          <p class="text-on-surface-variant mt-5 max-w-lg mx-auto">Real experiences from real guests who found their
+            perfect Sajek escape at Meghchui Resort.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="glass-card rounded-2xl p-7 fade-up">
+            <div class="flex gap-1 mb-5"><span class="text-primary-fixed text-lg">★★★★★</span></div>
+            <p class="text-on-surface-variant text-sm leading-relaxed mb-6 italic">"Waking up to the sea of clouds from
+              our balcony was the most magical experience of our lives. Meghchui's rooms are beautiful, the breakfast
+              was fresh, and the team was so welcoming. We'll definitely be back!"</p>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 bg-primary-fixed/20 rounded-full flex items-center justify-center text-primary-fixed font-bold text-sm">
+                RK</div>
+              <div>
+                <div class="font-bold text-sm text-white">Rafiqul Karim</div>
+                <div class="text-xs text-on-surface-variant">Dhaka · Family Trip</div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl p-7 fade-up border border-primary-fixed/20">
+            <div class="flex gap-1 mb-5"><span class="text-primary-fixed text-lg">★★★★★</span></div>
+            <p class="text-on-surface-variant text-sm leading-relaxed mb-6 italic">"The location is unbeatable — right
+              next to Sajek Rock Garden with the most stunning Mizoram views. The swing chair on the balcony became our
+              favourite spot. Meghchui is easily the best resort in Sajek!"</p>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 bg-primary-fixed/20 rounded-full flex items-center justify-center text-primary-fixed font-bold text-sm">
+                NS</div>
+              <div>
+                <div class="font-bold text-sm text-white">Nadia Sultana</div>
+                <div class="text-xs text-on-surface-variant">Chittagong · Couple's Stay</div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl p-7 fade-up">
+            <div class="flex gap-1 mb-5"><span class="text-primary-fixed text-lg">★★★★★</span></div>
+            <p class="text-on-surface-variant text-sm leading-relaxed mb-6 italic">"We booked during the Summer Offer
+              and saved a lot. The rooms are premium, the service is 24/7 and the view is absolutely breathtaking. The
+              generator backup was a great touch — no issues at all. Highly recommended!"</p>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 bg-primary-fixed/20 rounded-full flex items-center justify-center text-primary-fixed font-bold text-sm">
+                TI</div>
+              <div>
+                <div class="font-bold text-sm text-white">Tahmid Islam</div>
+                <div class="text-xs text-on-surface-variant">Sylhet · Friends Group</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 12 — CONTACT
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6 bg-surface-container-lowest" id="contact">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-14">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Get in Touch · Book Your
+            Stay</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">Contact Meghchui Resort</h2>
+          <p class="text-on-surface-variant mt-5 max-w-lg mx-auto">Ready to escape to the clouds? Have questions about
+            our rooms or offers? We're always here — reach us anytime.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+          <!-- Left: Contact Info -->
+          <div class="space-y-7 fade-up">
+            <div class="space-y-5">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-12 h-12 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-primary-fixed"
+                    style="font-variation-settings:'FILL' 1;">location_on</span>
+                </div>
+                <div>
+                  <div class="text-xs text-on-surface-variant mb-1 uppercase tracking-widest font-bold">Resort Address
+                  </div>
+                  <p class="text-white font-semibold leading-relaxed">Ruilui Para, Sajek Rock Garden (beside)<br />Sajek
+                    Valley, Rangamati, Chittagong, Bangladesh</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-12 h-12 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-primary-fixed"
+                    style="font-variation-settings:'FILL' 1;">call</span>
+                </div>
+                <div>
+                  <div class="text-xs text-on-surface-variant mb-1 uppercase tracking-widest font-bold">Phone · Booking
+                  </div>
+                  <a href="tel:+8801834682762"
+                    class="text-white font-bold text-lg hover:text-primary-fixed transition block">01834-682762</a>
+                  <a href="tel:+8801820032975"
+                    class="text-white font-bold text-lg hover:text-primary-fixed transition block">01820-032975</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-12 h-12 bg-[#25D366]/10 border border-[#25D366]/30 rounded-xl flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6 text-[#25D366]" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs text-on-surface-variant mb-1 uppercase tracking-widest font-bold">WhatsApp</div>
+                  <a href="https://wa.me/8801834682762" target="_blank"
+                    class="text-white font-bold text-lg hover:text-[#25D366] transition">+880 1834-682762</a>
+                  <div class="text-xs text-on-surface-variant mt-0.5">Fastest response · Available 24/7</div>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-12 h-12 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-primary-fixed"
+                    style="font-variation-settings:'FILL' 1;">schedule</span>
+                </div>
+                <div>
+                  <div class="text-xs text-on-surface-variant mb-1 uppercase tracking-widest font-bold">Check-In /
+                    Check-Out</div>
+                  <p class="text-white font-semibold">Check-In: After 2:00 PM</p>
+                  <p class="text-white font-semibold">Check-Out: Until 12:00 PM</p>
+                </div>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-4 pt-2">
+              <a href="https://wa.me/8801834682762?text=Hi%20Meghchui%20Resort%2C%20I%20want%20to%20book%20a%20room"
+                target="_blank"
+                class="bg-primary-fixed text-on-primary-fixed px-8 py-4 rounded-full font-bold text-base hover:brightness-110 transition-all active:scale-95 neon-glow flex items-center gap-2">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+                </svg>
+                WhatsApp Now
+              </a>
+              <a href="tel:+8801834682762"
+                class="border border-primary-fixed/50 text-primary-fixed px-8 py-4 rounded-full font-bold text-base hover:bg-primary-fixed/10 transition-all flex items-center gap-2">
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings:'FILL' 1;">call</span>
+                Call Us
+              </a>
+            </div>
+          </div>
+          <!-- Right: Image + Hours card -->
+          <div class="space-y-6 fade-up">
+            <div class="relative rounded-3xl overflow-hidden group">
+              <img
+                src="https://scontent.fjsr11-1.fna.fbcdn.net/v/t39.30808-6/565643330_1279200320674465_6660755151724952832_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=86c6b0&_nc_eui2=AeHwhDH4MewpjNrY8Ot1jgL58ajr6UTmoovxqOvpROaii38M_si0BJwCiO05CmdMlb4ovo9cjkaywzpkjHjvo2q0&_nc_ohc=fttj-PzqfcYQ7kNvwGp1Xni&_nc_oc=AdrMxjHe2lxhoZoAoMpQqQFPLWzRy-MvGlFcaHUwdpQrHarMStXAR80IW_upy7c3qus&_nc_zt=23&_nc_ht=scontent.fjsr11-1.fna&_nc_gid=nJYqwJVIsVHsFXAfy5TEpw&_nc_ss=7b2a8&oh=00_Af6A9V4umrtpf7NSVVfSvH85-UnlwECsfEGuhnjerLA9aQ&oe=6A137B9A"
+                alt="Meghchui Resort Sajek Valley misty cabin"
+                class="w-full object-cover aspect-[4/3] rounded-3xl gallery-img border border-primary-fixed/10"
+                onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1400&q=90'" />
+              <div class="absolute inset-0 rounded-3xl bg-gradient-to-t from-background/60 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 z-10">
+                <div class="text-primary-fixed text-xs font-bold uppercase tracking-widest mb-1">📍 Our Resort</div>
+                <div class="text-white font-bold text-lg">Ruilui Para, Sajek Valley</div>
+              </div>
+            </div>
+            <div class="glass-card rounded-2xl p-6">
+              <h4 class="text-xs font-bold text-primary-fixed mb-4 uppercase tracking-widest">Booking & Stay Details
+              </h4>
+              <div class="space-y-3 text-sm">
+                <div class="flex justify-between items-center">
+                  <span class="text-on-surface-variant">Booking Enquiries</span>
+                  <span class="text-white font-semibold">Daily · 8am – 10pm</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-on-surface-variant">WhatsApp Support</span>
+                  <span class="text-white font-semibold">24 / 7</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-on-surface-variant">Rooms Available</span>
+                  <span class="text-primary-fixed font-semibold">Only 4 — Book Early!</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-on-surface-variant">Summer Offer Ends</span>
+                  <span class="text-primary-fixed font-semibold">25 May 2026</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="bg-surface-container-lowest border-t border-white/5 pt-16 pb-8 px-5 md:px-6">
+    <div class="max-w-[1280px] mx-auto">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12">
+        <!-- Brand -->
+        <div class="space-y-5 lg:col-span-1">
+          <a href="#home">
+            <img src="https://i.ibb.co.com/8gRwFhN1/Onwesha-Tours-and-Travels-removebg-preview.png"
+              alt="Meghchui Resort Logo" class="h-16 w-auto object-contain" onerror="this.style.display='none'" />
+          </a>
+          <p class="text-on-surface-variant text-sm leading-relaxed max-w-xs">
+            Meghchui Resort — Sajek's premier cloud valley hideaway. 4 exclusive semi-duplex rooms with Mizoram views,
+            free breakfast, and 24/7 service at Ruilui Para.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://wa.me/8801834682762" target="_blank"
+              class="group w-10 h-10 rounded-full flex items-center justify-center border border-white/10 bg-white/5 hover:bg-[#25D366] transition-all">
+              <svg class="w-4 h-4 text-[#25D366] group-hover:text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+              </svg>
+            </a>
+            <a href="#" target="_blank"
+              class="group w-10 h-10 rounded-full flex items-center justify-center border border-white/10 bg-white/5 hover:bg-primary-fixed transition-all">
+              <svg class="w-4 h-4 text-primary-fixed group-hover:text-on-primary-fixed" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-xs font-bold text-white mb-7 uppercase tracking-[0.2em] border-l-4 border-primary-fixed pl-4">
+            Quick Links</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#home"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Home</a>
+            </li>
+            <li><a href="#about"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>About
+                Meghchui</a></li>
+            <li><a href="#rooms"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Our
+                Rooms</a></li>
+            <li><a href="#amenities"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Amenities</a>
+            </li>
+            <li><a href="#gallery"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Gallery</a>
+            </li>
+            <li><a href="#contact"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Contact</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Stay Info -->
+        <div>
+          <h4 class="text-xs font-bold text-white mb-7 uppercase tracking-[0.2em] border-l-4 border-primary-fixed pl-4">
+            Stay Info</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#rooms"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Cloud
+                View Suite</a></li>
+            <li><a href="#rooms"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Mountain
+                Mist Suite</a></li>
+            <li><a href="#offer"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Summer
+                20% Off Offer</a></li>
+            <li><a href="#amenities"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Free
+                Breakfast · Balcony</a></li>
+            <li><a href="#about"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Sajek
+                Rock Garden · Ruilui</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Card -->
+        <div class="glass-card p-6 rounded-2xl">
+          <h4 class="text-xs font-black text-primary-fixed mb-5 uppercase tracking-widest">Contact Us</h4>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary-fixed text-lg shrink-0 mt-0.5"
+                style="font-variation-settings:'FILL' 1;">location_on</span>
+              <p class="text-xs text-gray-300 leading-relaxed">Ruilui Para, Sajek Rock Garden (beside)<br />Sajek
+                Valley, Rangamati, Chittagong, Bangladesh</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-[#25D366] shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+              </svg>
+              <a href="https://wa.me/8801834682762" target="_blank"
+                class="text-sm text-white font-bold hover:text-[#25D366] transition">+880 1834-682762</a>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-primary-fixed text-lg shrink-0"
+                style="font-variation-settings:'FILL' 1;">call</span>
+              <a href="tel:+8801820032975"
+                class="text-sm text-white font-bold hover:text-primary-fixed transition">01820-032975</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-5">
+        <p class="text-gray-500 text-xs tracking-widest uppercase">
+          © 2026 <span class="text-[#CAFD00]">Meghchui Resort</span> — Sajek Valley, Rangamati, Bangladesh
+        </p>
+        <div class="flex items-center gap-6">
+          <span class="text-[10px] text-gray-600 uppercase tracking-[0.3em]">Sajek · Rangamati</span>
+          <span class="text-[10px] text-gray-600 uppercase tracking-[0.3em]">24/7 Support</span>
+          <span class="text-[10px] text-gray-600 uppercase tracking-[0.3em]">Premium Stay ☁️</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/8801834682762?text=Hi%20Meghchui%20Resort%2C%20I%20want%20to%20book%20a%20room" target="_blank"
+    class="whatsapp-float" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+    <svg width="30" height="30" fill="white" viewBox="0 0 24 24">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <script>
+    // Mobile menu
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => menu.classList.toggle('open'));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+
+    // Scroll fade-up animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // Navbar scroll shadow
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('shadow-xl', window.scrollY > 60);
+    });
+  </script>
+
+</body>
+
+</html>
